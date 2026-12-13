@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=4000&pause=2500&color=6E94B8&vCenter=true&width=520&height=30&lines=Understanding+systems.+Building+with+purpose.;Security%2C+software%2C+and+continuous+learning." alt="Understanding systems. Building with purpose. Security, software, and continuous learning." />
 
-I’m pursuing a B.Tech in Cyber Security at SJCET Palai, Kerala. I build software to understand how systems work, with a focus on security, cryptography, and networking. My projects explore everything from encrypted steganography and peer-to-peer collaboration to gesture-controlled graphics.
+I’m pursuing a B.Tech in Cyber Security at SJCET Palai, Kerala. I build software to understand how systems work, with a focus on security, cryptography, and networking. My projects explore encrypted steganography, browser-to-browser file sharing, and peer-to-peer collaboration.
 
 [Portfolio](https://milen.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/milensebastian/)
 
@@ -12,9 +12,9 @@ I’m pursuing a B.Tech in Cyber Security at SJCET Palai, Kerala. I build softwa
 
 | Project | Overview | Explore |
 | :--- | :--- | :--- |
+| **[Bridge](https://github.com/milensebastian/Bridge)** | Encrypted file and clipboard sharing between browsers, with QR pairing and no account or app installation. | [Live demo](https://bridge-eight-beryl.vercel.app/) |
 | **[StegoVault](https://github.com/milensebastian/stegovault)** | Steganography and steganalysis platform with AES-256-GCM encryption. | [Live demo](https://stegovault-two.vercel.app/) |
-| **[FORGE](https://github.com/milensebastian/forge-p2p)** | Peer-to-peer collaborative workspace built with WebRTC and Yjs. | [Live demo](https://forge-p2p.vercel.app/) |
-| **[AETHIRIA](https://github.com/milensebastian/AETHIRIA)** | Real-time 3D particle art controlled by hand gestures, built with Three.js and MediaPipe Hands. | [Live demo](https://aethiria-woad.vercel.app/) |
+| **[FORGE P2P](https://github.com/milensebastian/forge-p2p)** | Peer-to-peer collaborative workspace built with WebRTC and Yjs. | [Live demo](https://forge-p2p.vercel.app/) |
 
 ## Open-source contributions
 
