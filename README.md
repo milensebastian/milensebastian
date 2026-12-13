@@ -16,21 +16,6 @@ I’m pursuing a B.Tech in Cyber Security at SJCET Palai, Kerala. I build softwa
 | **[StegoVault](https://github.com/milensebastian/stegovault)** | Steganography and steganalysis platform with AES-256-GCM encryption. | [Live demo](https://stegovault-two.vercel.app/) |
 | **[FORGE P2P](https://github.com/milensebastian/forge-p2p)** | Peer-to-peer collaborative workspace built with WebRTC and Yjs. | [Live demo](https://forge-p2p.vercel.app/) |
 
-## Open-source contributions
-
-A selection of pull requests I’ve submitted to projects in the Bitcoin and Ethereum ecosystems. Follow the links for discussion and current status.
-
-| Project | Contribution |
-| :--- | :--- |
-| Bitcoin Core GUI | [Clarify offline PSBT broadcast status](https://github.com/bitcoin-core/gui/pull/975) |
-| libsecp256k1 | [Limit Coverage to single-config generators](https://github.com/bitcoin-core/secp256k1/pull/2022) |
-| libsecp256k1 | [Link the CMake installation check to the installed shared library](https://github.com/bitcoin-core/secp256k1/pull/2018) |
-| Go Ethereum | [Stabilize endpoint predictions](https://github.com/ethereum/go-ethereum/pull/36401) |
-
-[All pull requests](https://github.com/pulls?q=is%3Apr+author%3Amilensebastian) · [Issues](https://github.com/issues?q=is%3Aissue+author%3Amilensebastian)
-
-<!-- Add future contribution highlights to the table above. -->
-
 ## Technologies & tools
 
 | Area | Technologies |
